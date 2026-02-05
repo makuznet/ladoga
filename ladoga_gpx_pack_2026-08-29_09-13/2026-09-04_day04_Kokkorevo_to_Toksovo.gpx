@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 4: Коккорево → Токсово/Кавголово</name>
+    <time>2025-11-13T17:07:19.446665Z</time>
+  </metadata>
+  <rte><name>День 4: Коккорево → Токсово/Кавголово</name>
+    <rtept lat="60.032309" lon="31.064464">
+      <name>kokkorevo_area</name>
+      <desc>Смешанное покрытие (≈45–55 км). Въезд на Карельский перешеек мягко, ночёвка у озёр.</desc>
+    </rtept>
+    <rtept lat="60.092500" lon="31.007500">
+      <name>vaganovo_platform</name>
+    </rtept>
+    <rtept lat="60.024626" lon="30.645873">
+      <name>vsevolozhsk_center</name>
+    </rtept>
+    <rtept lat="60.149700" lon="30.512200">
+      <name>toksovo_center</name>
+    </rtept>
+    <rtept lat="60.179097" lon="30.503320">
+      <name>kavgolovskoe_lake</name>
+    </rtept>
+  </rte>
+</gpx>

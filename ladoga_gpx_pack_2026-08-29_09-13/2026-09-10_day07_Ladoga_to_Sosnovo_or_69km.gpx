@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 7: Ладожский берег → Сосново/69 км (эвак-опции)</name>
+    <time>2025-11-13T17:07:19.448086Z</time>
+  </metadata>
+  <rte><name>День 7: Ладожский берег → Сосново/69 км (эвак-опции)</name>
+    <rtept lat="60.620220" lon="30.507480">
+      <name>ustye_burnaya_beach</name>
+      <desc>Грунт/гравий → съезд к станции Сосново (или вариант Nikitino/«69 км») для сокращения/эвакуации.</desc>
+    </rtept>
+    <rtept lat="60.600070" lon="30.610520">
+      <name>mys_reznoi</name>
+    </rtept>
+    <rtept lat="60.554503" lon="30.610722">
+      <name>pyatirechye</name>
+    </rtept>
+    <rtept lat="60.523937" lon="30.549053">
+      <name>denisovo</name>
+    </rtept>
+    <rtept lat="60.550296" lon="30.216343">
+      <name>sosnovo_station</name>
+    </rtept>
+  </rte>
+</gpx>

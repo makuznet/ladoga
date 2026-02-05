@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 5: Токсово/Кавголово → Орехово (входы на тропы)</name>
+    <time>2025-11-13T17:07:19.447166Z</time>
+  </metadata>
+  <rte><name>День 5: Токсово/Кавголово → Орехово (входы на тропы)</name>
+    <rtept lat="60.179097" lon="30.503320">
+      <name>kavgolovskoe_lake</name>
+      <desc>Асфальт/грунт (≈35–45 км). Финиш у входа на Ореховскую велотропу.</desc>
+    </rtept>
+    <rtept lat="60.370947" lon="30.371094">
+      <name>vaskelovo_station</name>
+    </rtept>
+    <rtept lat="60.364065" lon="30.314709">
+      <name>lembolovskoe_lake</name>
+    </rtept>
+    <rtept lat="60.466905" lon="30.259430">
+      <name>orekhovo_station</name>
+    </rtept>
+    <rtept lat="60.461980" lon="30.264550">
+      <name>orekhovo_trailhead</name>
+    </rtept>
+  </rte>
+</gpx>

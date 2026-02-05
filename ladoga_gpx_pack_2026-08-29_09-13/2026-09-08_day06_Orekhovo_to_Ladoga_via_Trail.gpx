@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 6: Орехово → Ладога (Ореховская тропа: Далёкая — Резной — Бурная)</name>
+    <time>2025-11-13T17:07:19.447655Z</time>
+  </metadata>
+  <rte><name>День 6: Орехово → Ладога (Ореховская тропа: Далёкая — Резной — Бурная)</name>
+    <rtept lat="60.466905" lon="30.259430">
+      <name>orekhovo_station</name>
+      <desc>Лесные/грунтовые дороги (до 25–35 км по лесу). Выход на Ладогу через проверенные узлы тропы.</desc>
+    </rtept>
+    <rtept lat="60.461980" lon="30.264550">
+      <name>orekhovo_trailhead</name>
+    </rtept>
+    <rtept lat="60.459140" lon="30.296020">
+      <name>orekhovo_cross1</name>
+    </rtept>
+    <rtept lat="60.523937" lon="30.549053">
+      <name>denisovo</name>
+    </rtept>
+    <rtept lat="60.554503" lon="30.610722">
+      <name>pyatirechye</name>
+    </rtept>
+    <rtept lat="60.551850" lon="30.643740">
+      <name>turn_to_ladoga</name>
+    </rtept>
+    <rtept lat="60.564760" lon="30.653740">
+      <name>ladoga_appendix_jct</name>
+    </rtept>
+    <rtept lat="60.573480" lon="30.678420">
+      <name>dalekaya_dam_mayak</name>
+    </rtept>
+    <rtept lat="60.600070" lon="30.610520">
+      <name>mys_reznoi</name>
+    </rtept>
+    <rtept lat="60.620220" lon="30.507480">
+      <name>ustye_burnaya_beach</name>
+    </rtept>
+  </rte>
+</gpx>

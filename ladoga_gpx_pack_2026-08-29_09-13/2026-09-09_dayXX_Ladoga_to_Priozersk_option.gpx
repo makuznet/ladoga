@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Опция: Ладога → Приозерск (Tochka na Karte)</name>
+    <time>2025-11-13T17:07:19.449411Z</time>
+  </metadata>
+  <rte><name>Опция: Ладога → Приозерск (Tochka na Karte)</name>
+    <rtept lat="60.620220" lon="30.507480">
+      <name>ustye_burnaya_beach</name>
+      <desc>Альтернатива дню 7–8: дотянуть до Приозерска для ночёвки в «Точка на карте». Затем электричкой/велом обратно.</desc>
+    </rtept>
+    <rtept lat="60.600070" lon="30.610520">
+      <name>mys_reznoi</name>
+    </rtept>
+    <rtept lat="60.573480" lon="30.678420">
+      <name>dalekaya_dam_mayak</name>
+    </rtept>
+    <rtept lat="61.035979" lon="30.115589">
+      <name>priozersk_center</name>
+    </rtept>
+    <rtept lat="61.041944" lon="30.178889">
+      <name>tochka_na_karte_prioz</name>
+    </rtept>
+  </rte>
+</gpx>

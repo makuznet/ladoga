@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Ladoga 2026 — мастер точки (стоянки, вода, магазины, эвак, отели)</name>
+    <time>2025-11-13T17:07:19.450939Z</time>
+  </metadata>
+  <wpt lat="60.573480" lon="30.678420">
+    <name>Стоянка: бухта Далёкая (дамба/мол)</name>
+    <sym>Campground</sym>
+    <type>camp</type>
+    <desc>Песчаные берега, защищено. Уважайте ограничения. Осмотр мола с маячком.</desc>
+  </wpt>
+  <wpt lat="60.600070" lon="30.610520">
+    <name>Стоянка: мыс Резной (панорамы)</name>
+    <sym>Campground</sym>
+    <type>camp</type>
+    <desc>Красивый мыс, места под палатки. Следы стоянок — проверяйте правила ООПТ.</desc>
+  </wpt>
+  <wpt lat="60.620220" lon="30.507480">
+    <name>Стоянка: пляж устья р. Бурная</name>
+    <sym>Campground</sym>
+    <type>camp</type>
+    <desc>Широкий пляж. Возможна вода из Ладоги с фильтрацией.</desc>
+  </wpt>
+  <wpt lat="60.032309" lon="31.064464">
+    <name>Стоянка: Коккоревский заказник (осторожно)</name>
+    <sym>Campground</sym>
+    <type>camp</type>
+    <desc>Только при соблюдении режима ООПТ. Без разведения костров, убирать за собой.</desc>
+  </wpt>
+  <wpt lat="60.118765" lon="31.080604">
+    <name>Вода: Ладога (Осиновец)</name>
+    <sym>Water</sym>
+    <type>water</type>
+    <desc>Забор воды из озера → фильтр/кипячение.</desc>
+  </wpt>
+  <wpt lat="60.179097" lon="30.503320">
+    <name>Вода: Кавголовское озеро</name>
+    <sym>Water</sym>
+    <type>water</type>
+    <desc>Забор воды → фильтр/кипячение.</desc>
+  </wpt>
+  <wpt lat="60.364065" lon="30.314709">
+    <name>Вода: Лемболовское озеро (пляжи)</name>
+    <sym>Water</sym>
+    <type>water</type>
+    <desc>Забор воды → фильтр/кипячение.</desc>
+  </wpt>
+  <wpt lat="61.039787" lon="30.131130">
+    <name>Магазины: ТЦ «Северопарковый» (Приозерск)</name>
+    <sym>Shopping Center</sym>
+    <type>shop</type>
+    <desc>Супермаркеты/аптеки. Северопарковая, 1.</desc>
+  </wpt>
+  <wpt lat="60.550309" lon="30.216514">
+    <name>Сосново: «Магнит»/рядом ТЦ</name>
+    <sym>Supermarket</sym>
+    <type>shop</type>
+    <desc>Вокзальная, 21Б.</desc>
+  </wpt>
+  <wpt lat="60.372256" lon="30.369048">
+    <name>Васкелово: «Пятёрочка» у ст.</name>
+    <sym>Supermarket</sym>
+    <type>shop</type>
+    <desc>Привокзальная пл., 3.</desc>
+  </wpt>
+  <wpt lat="61.041944" lon="30.178889">
+    <name>Отель: «Точка на карте. Приозерск»</name>
+    <sym>Lodging</sym>
+    <type>hotel</type>
+    <desc>Комфортная остановка на берегу Ладоги.</desc>
+  </wpt>
+  <wpt lat="61.652021" lon="30.683825">
+    <name>Отель: «Дача Винтера» (север Ладоги, опционально)</name>
+    <sym>Lodging</sym>
+    <type>hotel</type>
+    <desc>Далеко на север, под расширение маршрута.</desc>
+  </wpt>
+  <wpt lat="59.960341" lon="31.028969">
+    <name>Эвак: ст. Петрокрепость (Ириновское)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Ириновское направление.</desc>
+  </wpt>
+  <wpt lat="60.092500" lon="31.007500">
+    <name>Эвак: платф. Ваганово (Ириновское)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Ириновское направление.</desc>
+  </wpt>
+  <wpt lat="60.126360" lon="31.065469">
+    <name>Эвак: ст. Ладожское Озеро</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Ириновское направление.</desc>
+  </wpt>
+  <wpt lat="60.370947" lon="30.371094">
+    <name>Эвак: ст. Васкелово (Приозерское)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Приозерское направление.</desc>
+  </wpt>
+  <wpt lat="60.466905" lon="30.259430">
+    <name>Эвак: ст. Орехово (Приозерское)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Вход на тропы.</desc>
+  </wpt>
+  <wpt lat="60.513333" lon="30.405556">
+    <name>Эвак: платф. Никитино (бывш. «69 км»)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Между Орехово и Сосново.</desc>
+  </wpt>
+  <wpt lat="60.550296" lon="30.216343">
+    <name>Эвак: ст. Сосново (Приозерское)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Удобный узел.</desc>
+  </wpt>
+  <wpt lat="60.725278" lon="30.073889">
+    <name>Эвак: ст. Громово (Приозерское)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Выход на побережье/возврат.</desc>
+  </wpt>
+  <wpt lat="61.035979" lon="30.115589">
+    <name>Эвак: Приозерск (ж/д, автовокзал)</name>
+    <sym>Railway Station</sym>
+    <type>evac</type>
+    <desc>Станция/автобусы; крепость Корела рядом.</desc>
+  </wpt>
+</gpx>

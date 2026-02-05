@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 8 (Пт 11.09): Сосново → Санкт‑Петербург (коридор до старта)</name>
+    <time>2025-11-13T17:07:19.448763Z</time>
+  </metadata>
+  <rte><name>День 8 (Пт 11.09): Сосново → Санкт‑Петербург (коридор до старта)</name>
+    <rtept lat="60.550296" lon="30.216343">
+      <name>sosnovo_station</name>
+      <desc>Асфальт (≈50–70 км в зависимости от варианта въезда). Возврат в город к выходным.</desc>
+    </rtept>
+    <rtept lat="60.370947" lon="30.371094">
+      <name>vaskelovo_station</name>
+    </rtept>
+    <rtept lat="60.149700" lon="30.512200">
+      <name>toksovo_center</name>
+    </rtept>
+    <rtept lat="59.942597" lon="30.401603">
+      <name>bolsheokhtinsky_most</name>
+    </rtept>
+    <rtept lat="59.903056" lon="30.261667">
+      <name>ekateringof_park</name>
+    </rtept>
+    <rtept lat="59.852411" lon="30.167386">
+      <name>yuzhno_primorskiy_park</name>
+    </rtept>
+    <rtept lat="59.849419" lon="30.104423">
+      <name>start_peterhof_88k2</name>
+    </rtept>
+  </rte>
+</gpx>

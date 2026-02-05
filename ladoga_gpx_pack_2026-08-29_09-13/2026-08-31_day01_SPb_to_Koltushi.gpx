@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 1: Петергофское ш. 88к2 → Колтуши (через парки и мост)</name>
+    <time>2025-11-13T17:07:19.420819Z</time>
+  </metadata>
+  <rte><name>День 1: Петергофское ш. 88к2 → Колтуши (через парки и мост)</name>
+    <rtept lat="59.849419" lon="30.104423">
+      <name>start_peterhof_88k2</name>
+      <desc>Асфальтовый день (≈45–50 км). Маршрут через парковые коридоры и Большеохтинский мост, далее в сторону Колтушей по Колтушскому шоссе.</desc>
+    </rtept>
+    <rtept lat="59.852411" lon="30.167386">
+      <name>yuzhno_primorskiy_park</name>
+    </rtept>
+    <rtept lat="59.903056" lon="30.261667">
+      <name>ekateringof_park</name>
+    </rtept>
+    <rtept lat="59.942597" lon="30.401603">
+      <name>bolsheokhtinsky_most</name>
+    </rtept>
+    <rtept lat="60.023762" lon="30.647796">
+      <name>koltushskoe_shosse_node</name>
+    </rtept>
+    <rtept lat="59.932996" lon="30.655306">
+      <name>koltushi_center</name>
+    </rtept>
+  </rte>
+</gpx>

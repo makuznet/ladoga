@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPT-5 Pro" xmlns="http://www.topografix.com/GPX/1/1" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://www.topografix.com/GPX/1/1 
+     http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>День 3: Осиновец/Коккорево — локальная петля (музей, маяк, пляжи)</name>
+    <time>2025-11-13T17:07:19.445862Z</time>
+  </metadata>
+  <rte><name>День 3: Осиновец/Коккорево — локальная петля (музей, маяк, пляжи)</name>
+    <rtept lat="60.032309" lon="31.064464">
+      <name>kokkorevo_area</name>
+      <desc>Небольшая петля для осмотра музея «Дорога жизни» и маяка. Отдых у Ладоги.</desc>
+    </rtept>
+    <rtept lat="60.126360" lon="31.065469">
+      <name>lad_ozero_station</name>
+    </rtept>
+    <rtept lat="60.118765" lon="31.080604">
+      <name>osinovets_lighthouse</name>
+    </rtept>
+    <rtept lat="60.032309" lon="31.064464">
+      <name>kokkorevo_area</name>
+    </rtept>
+  </rte>
+</gpx>
